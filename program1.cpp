@@ -9,8 +9,8 @@ class Student{
 
     void display(){
         cout << "Name: " << name << endl;
-        cout << "Name: " << gpa << endl;
-        cout << "Name: " << age << endl;
+        cout << "GPA: " << gpa << endl;
+        cout << "Age: " << age << endl;
     }
 }; 
 
